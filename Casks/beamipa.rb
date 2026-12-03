@@ -1,6 +1,6 @@
 cask "beamipa" do
   version "1.15"
-  sha256 "f1a4ae712291d2f8c5df7b5092c967865be1b8bde625c06d72bf02384f8a9cf9"
+  sha256 "e8831cda57aa219ba590e88b517f29fe2556fef6c77caa823f6a498f24f72c91"
 
   url "https://github.com/nonenoobgamer-lab/BeamIPA/releases/download/v#{version}/BeamIPA-#{version}.dmg"
   name "BeamIPA"
@@ -8,7 +8,6 @@ cask "beamipa" do
   homepage "https://beamipa.app/"
 
   depends_on macos: ">= :sequoia"
-  depends_on arch: :arm64
 
   app "BeamIPA.app"
 
