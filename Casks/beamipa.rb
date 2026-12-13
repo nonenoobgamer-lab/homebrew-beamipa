@@ -1,6 +1,6 @@
 cask "beamipa" do
-  version "1.26"
-  sha256 "73c28eef6e5a3853865c094e36022951e38ba3880cffa163f38e7cb508494d52"
+  version "1.27"
+  sha256 "7caa5692d4ec8f6ec393cea0cd5502e9ee038ae7217b84c7cfb58ee2d9ada432"
 
   url "https://github.com/nonenoobgamer-lab/BeamIPA/releases/download/v#{version}/BeamIPA-#{version}.dmg"
   name "BeamIPA"
